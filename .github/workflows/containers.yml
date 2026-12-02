@@ -79,8 +79,7 @@ jobs:
           push: false
           tags: phparrot-${{ matrix.alvo }}:ci
           build-args: ${{ steps.argumentos.outputs.build-args }}
-          cache-from: type=gha,scope=${{ matrix.alvo }}
-          cache-to: type=gha,mode=max,scope=${{ matrix.alvo }}
+          no-cache: true
 
       - name: Trivy SARIF
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
