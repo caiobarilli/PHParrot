@@ -1,2 +1,2 @@
-FROM ghcr.io/caiobarilli/llm-gateway:0.1.0@sha256:e6ae30b5e2cbc5c54ae699cf26788868e258227d7b2f745a5917bca42d51e29d
+FROM ghcr.io/caiobarilli/llm-gateway:0.1.1@sha256:9a8834e16c26af35d20fb9b8b87e6e161e8e74762588e69d8ae8c2dc30469bda
 USER 10002:10002
